@@ -105,8 +105,17 @@ Lideré el equipo de desarrollo del sub-dominio de Transacciones usando un stack
 
 ***Octubre 2018 - Abril 2021***
 
-Migración el subdominio de Catalog desde un monolítico PHP hacia microservicios implementado en **Scala** y **Akka**.
+Migré el subdominio de Product Catalog desde un monolítico PHP hacia microservicios implementado en **Scala** y **Akka**, siguiendo una arquitectura ES/CQRS.
 
+En términos de volumen, el microservicio de Product Catalog manejaba alrededor de 20 millones de productos.
+
+Tuve contacto directo con al CTO y CEO para darles visibilidad del avance del proyecto y discutir el roadmap.
+
+Llevé adelante entrevistas técnicas de postulantes a puestos dentro mi equipo.
+
+
+* Lenguajes: Scala
+* Runtime: Akka
 * Persistencia: **MongoDB**, **Elasticsearch**
 * Mensajería: **Kafka**
 * Deployment: **Docker**, **Kubernetes**
