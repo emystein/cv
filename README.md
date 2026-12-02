@@ -113,14 +113,7 @@ Tuve contacto directo con al CTO y CEO para darles visibilidad del avance del pr
 
 Llevé adelante entrevistas técnicas de postulantes a puestos dentro mi equipo.
 
-
-* Lenguajes: Scala
-* Runtime: Akka
-* Persistencia: **MongoDB**, **Elasticsearch**
-* Mensajería: **Kafka**
-* Deployment: **Docker**, **Kubernetes**
-* CI: **CircleCI**
-* Monitoring: **NewRelic**, **Grafana**, **Kibana**
+Stack Tecnológico: **Scala**, **Akka**, **MongoDB**, **Elasticsearch**, **Kafka**, **Docker**, **Kubernetes**, **CircleCI**, **NewRelic**, **Grafana**, **Kibana**
 
 
 ### Developer
@@ -148,7 +141,7 @@ Algunos de los componentes cuya arquitectura definí:
 * Product Information Management System
 * Repositorio escalable de Transacciones de Retail con capacidades de búsqueda por texto libre
 
-Tecnologías usadas: **Spring Cloud**, **Camel**, **Cassandra**, **Solr**, **Jenkins**
+Stack Tecnológico: **Spring Cloud**, **Camel**, **Cassandra**, **Solr**, **Jenkins**
 
 
 ### Tech Lead
