@@ -56,18 +56,23 @@ Apoyo las tecnologías y los standards abiertos y las prácticas ágiles de desa
 
 
 ## Programación
+* **Programación Orientada a Objetos (OOP)**
+* **Test-Driven Development (TDD)**
+* **Bases de datos relacionales y no relacionales**
+* **Web Services**
+* **Event Sourcing / CQRS**
 
-* Programación Orientada a Objetos
-* Programación Funcional
-* Test-Driven Development
-* Lenguajes de programación: Java, Kotlin, Scala, Ruby, Python, Javascript
-* Arquitecturas escalables
-* Web Services
-* Enterprise Integration: Camel, Kafka, JMS
-* Java Enterprise: Spring Framework, Hibernate/JPA
-* Bases de datos NoSQL: Cassandra, MongoDB
-* Desarrollo Web: Ruby on Rails, HTML, CSS
-
+### Technologías
+* Lenguajes de programación: **Java**, **Kotlin**, **Python**, **TypeScript**, **Scala**
+* IA: **Claude Code**, **Codex**
+* Sistemas Distribuidos: **Akka**, **Spring Cloud**
+* Enterprise Integration: **Kafka**, **Apache Camel**
+* Java Enterprise: **Spring Framework**, **Spring Boot**, **Hibernate**, **JPA**
+* Bases de Datos: **SQL**, **Redis**, **Cassandra**, **MongoDB**
+* Búsqueda: **Solr**, **Elasticsearch**
+* Web: **Spring MVC**, **Next.js**
+* Cloud: **AWS**
+* Deployment: **Docker**, **Kubernetes**
 
 ## Experiencia Laboral
 
@@ -77,7 +82,15 @@ Apoyo las tecnologías y los standards abiertos y las prácticas ágiles de desa
 
 ***Junio 2024 -***
 
-Desarrollo backend usando Claude Code, Codex, Kotlin, Spring, GraphQL, Kafka, Kubernetes, Open Telemetry.
+GoFundMe es la plataforma de crowdfunding más usada en los Estados Unidos.
+
+Implementé y mantuve servicios de  Backend en el equipo de Amplification, incluyendo integraciones con redes sociales e información estadística para los usuarios organizadores de fundraisers de GoFundMe para ayudarlos a maximizar el alcance de sus fundraisers.
+
+Diseñé un pipeline de DSR e implementé la primera versión, que incluyó el enmascarado de la información de los contactos de los usuarios que solicitaban DSR.
+
+Mantuve el servicio de URL Shortener, que sirve millones de URL cortas en GoFundMe.
+
+Tecnologías: **Claude Code**, **Codex**, **Kotlin**, **Spring**, **GraphQL**, **Kafka**, **Python**, **Django**, **Kubernetes**, **Open Telemetry**.
 
 ### Director de ingenieria
 
